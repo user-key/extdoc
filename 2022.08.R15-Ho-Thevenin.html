@@ -1,8 +1,7 @@
 <!--
         2022.08.R15-Ho-Thevenin.html
         
-        Copyright 2026 yuuzaki masahiro <user-key@joy.email.ne.jp>
-        
+        Copyright 2026 yuuzaki masahiro
 	   Released under the MIT license
 	   https://opensource.org/licenses/mit-license.php
         
@@ -36,12 +35,12 @@
 	交流回路やし<a href="https://ja.wikipedia.org/wiki/%E3%83%86%E3%83%96%E3%83%8A%E3%83%B3%E3%81%AE%E5%AE%9A%E7%90%86">
 		<b>鳳</b>・テブナンの定理</a>として記載していたら、別の人から「それ、代替定理やん」と重ねて突っ込まれたので、ラノベのタイトルのようになった件<br>
 	<a href="./2022.08.R15.html">前回、等価回路とエネルギー保存の法則から問題を解いてみた</a>が、
-	抵抗全体の電力 \(P = 2.134\,[\mathrm{kW}]\) から一相あたり \(L = 9\,[\Omega]\) と \(R_Y = 12\,[\Omega]\) の直列回路がY結線されたものと導き、
+	抵抗全体の電力 \(P = 2.134\,[\mathrm{kW}]\) から一相あたり \(X_L = 9\,[\Omega]\) と \(R_Y = 12\,[\Omega]\) の直列回路がY結線されたものと導き、
 	その後、リアクトルを出た後の抵抗四本部分に掛かる電圧は三相約 \(160\,[\mathrm{V}]\) と導いたところまで使い、ここから
 
 	<a href="https://ja.wikipedia.org/wiki/%E3%83%86%E3%83%96%E3%83%8A%E3%83%B3%E3%81%AE%E5%AE%9A%E7%90%86">
 		<b>鳳</b>・テブナンの定理</a>へ世界線を変えていく。<br>
-	まず等価回路から、「回路図通りに三相\(200\,[\mathrm{V}]\) の電源に \(9\,[\Omega]\) のLが通った後に抵抗が四本繋がっている回路」と
+	まず等価回路から、「回路図通りに三相\(200\,[\mathrm{V}]\) の電源に \(9\,[\Omega]\) の\(X_L\)が通った後に抵抗が四本繋がっている回路」と
 	「三相約 \(160\,[\mathrm{V}]\) の電源に抵抗四本繋がっている回路」は、抵抗回路にしてみれば、どの抵抗にも同じ電圧が掛かる為どちらも変わらない。<br>
 	計算を簡単にするため、後者を使って計算していく。
 	（こうすればリアクトルの複素数計算は不要になり簡単な作図で計算できる。三相約 \(160\,[\mathrm{V}]\) の電源点は説明時a'b'c'とする。
@@ -53,7 +52,7 @@
 		R_o = \frac{20}{2} = 10 \, [\Omega]
 	\]
 	まず、開放電圧 \(V_o\) はb'c'の中間点(x)とa'間の値となる為、	三相電源の中性点(N)とした時、
-	X-N : N-b'(又はc') : X-b'(又はc')は \(1 : 2 : \sqrt{3}\) で、
+	x-N : N-b'(又はc') : x-b'(又はc')は \(1 : 2 : \sqrt{3}\) で、
 	\(\angle\mathrm{a'Nb'}\text{(又はc')} \text{が} 120^{\circ} \text{で} \angle\mathrm{xNb'}\text{(又はc')} \text{が} 60^{\circ}\) の為、
 	\begin{align*}
 		V_o	&= \text{等価回路の}12[\Omega]\text{に掛かる相電圧} \times 1.5 \\ 
